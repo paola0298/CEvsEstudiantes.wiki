@@ -29,7 +29,7 @@ Se debe desarrollar un juego en el lenguaje de programación C++, haciendo uso d
 * Como usuario espero que haya un servidor de evolucionador universal, con el fin de que genere de manera correcta cada generación de estudiantes
 
 ### Distribución de historias de usuario por criticalidad
-![](https://github.com/paola0298/CEvsEstudiantes/blob/master/Screenshot%20from%202019-10-25%2016-36-59.png)
+![](https://github.com/paola0298/CEvsEstudiantes/blob/master/Documentacion/DeepinScreenshot_select-area_20191026160745.png)
 
 ### Descomposición de historias de usuario en tareas
 * Como usuario espero que haya un menú sencillo para poder seleccionar el modo de juego.
