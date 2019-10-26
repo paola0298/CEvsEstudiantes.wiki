@@ -104,7 +104,11 @@ Se debe desarrollar un juego en el lenguaje de programación C++, haciendo uso d
 ## Diagrama de clases
 
 ## Descripción de las estructuras de datos desarrolladas
+En esta tarea programada se hizo uso de las estructuras de datos que provee el lenguaje C++, como es el array y el vector.
 
 ## Descripción detallada de los algoritmos desarrollados
+Se desarrollo el algoritmo de A* para que sea utilizado por el 10% de los estudiantes por cada ola, así como también se desarrolló el algoritmo de Backtracking, para que sea utilizado por el resto de los estudiantes.
+También se desarrolló un algoritmo genético para ir evolucionando los estudiantes en sus diferentes atributos.
 
 ## Problemas encontrados en forma de bugs de github
+Ver en el repositorio la pestaña Issues.
